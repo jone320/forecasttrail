@@ -197,6 +197,7 @@ export async function payload(env) {
     const verifiedTwentySecond={
       NYC:{date:'2026-12-01',high:49,source:BASE+'/api/1/nwstext/202612020632-KOKX-CDUS41-CLINYC'},
       MDW:{date:'2026-12-01',high:46,source:BASE+'/api/1/nwstext/202612020633-KLOT-CDUS43-CLIMDW'},
+      LAX:{date:'2026-12-01',high:67,source:BASE+'/api/1/nwstext/202612020851-KLOX-CDUS46-CLILAX'},
     };
     const verifiedTwentyFirst={
       NYC:{date:'2026-11-30',high:58,source:BASE+'/api/1/nwstext/202612010630-KOKX-CDUS41-CLINYC'},
